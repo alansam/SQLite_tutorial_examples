@@ -1,0 +1,10 @@
+
+  pipe (_better_for)
+      literal ls |
+      command |
+      locate /chinook_tut_/ |
+      spec w1 nr @cc=data.changestr("_tut_", "_"); data="/bin/mv" data cc@ 1 |
+      command |
+      console ?
+      -- done
+

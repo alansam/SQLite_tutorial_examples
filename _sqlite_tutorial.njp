@@ -1,0 +1,9 @@
+
+  pipe (_sqlite_tutorial)
+      literal <> , https://www.sqlitetutorial.net/ , <> |
+      split , |
+      strip |
+      change /<>// |
+      spec 1-* 4 |
+      console ?
+

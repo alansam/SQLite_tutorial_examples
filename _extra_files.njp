@@ -1,0 +1,20 @@
+
+  pipe (_extra_files)
+   o: faninany |
+      sort |
+      spec 1-* 4 |
+      console ?
+
+      command ls |
+      nlocate /.sql/ |
+      nlocate /.db/ |
+      nlocate /.njp/ |
+      spec recno nw.2 right /)/ next 1-* nw |
+      o: ?
+
+      command ls |
+      count lines |
+      spec /~ files:/ 1 1-* nw |
+      o: ?
+      -- fin
+

@@ -1,0 +1,9 @@
+
+SELECT
+  TYPEOF(100),
+  TYPEOF(10.0),
+  TYPEOF('100'),
+  TYPEOF(x'1000'),
+  TYPEOF(NULL)
+  ;
+

@@ -1,0 +1,10 @@
+
+  pipe (_singles stall 1000 debug 0 )
+      literal ls . {} |
+      command |
+      sort |
+      unique singles |
+      spec 1-* 4 |
+      console ?
+      -- end of
+

@@ -2,8 +2,10 @@
   pipe (_singles stall 1000 debug 0 )
       literal ls . {} |
       command |
+      literal ~~<>~~ |
       sort |
       unique singles |
+      nlocate /~~<>~~/ |
       spec 1-* 4 |
       console ?
       -- end of

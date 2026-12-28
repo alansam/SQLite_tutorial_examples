@@ -1,0 +1,11 @@
+
+  pipe (_unlinked stall 1000 debug 0 )
+      -- look for files with single inodes |
+      literal ls -l |
+      command |
+      spec w2 1 w9 nw |
+      locate /1 / |
+      spec w2-* 4 |
+      console ?
+      -- fin
+

@@ -8,7 +8,7 @@ CREATE TABLE "artists" (
     [Name] NVARCHAR(120)
   );
 
-.import --csv tut_artists.csv artists
+.import --csv work/tut_artists.csv artists
 
 .schema artists
 

@@ -23,7 +23,7 @@ CREATE TABLE "customers" (
 CREATE INDEX [IFK_CustomerSupportRepId] ON "customers" ([SupportRepId]);
 CREATE INDEX customers_length_company ON customers (LENGTH(company));
 
-.import --csv tut_customers.csv customers
+.import --csv work/tut_customers.csv customers
 
 .schema customers
 

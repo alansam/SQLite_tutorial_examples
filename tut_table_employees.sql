@@ -24,7 +24,7 @@ CREATE TABLE "employees" (
   );
 CREATE INDEX [IFK_EmployeeReportsTo] ON "employees" ([ReportsTo]);
 
-.import tut_employees.csv employees
+.import --csv work/tut_employees.csv employees
 
 .schema employees
 

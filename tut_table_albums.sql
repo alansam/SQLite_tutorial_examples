@@ -12,7 +12,7 @@ CREATE TABLE "albums" (
   );
 CREATE INDEX [IFK_AlbumArtistId] ON "albums" ([ArtistId]);
 
-.import --csv tut_albums.csv albums
+.import --csv work/tut_albums.csv albums
 
 .schema albums
 

@@ -24,7 +24,7 @@ CREATE INDEX [IFK_TrackAlbumId] ON "tracks" ([AlbumId]);
 CREATE INDEX [IFK_TrackGenreId] ON "tracks" ([GenreId]);
 CREATE INDEX [IFK_TrackMediaTypeId] ON "tracks" ([MediaTypeId]);
 
-.import --csv tut_tracks.csv tracks
+.import --csv work/tut_tracks.csv tracks
 
 .schema tracks
 

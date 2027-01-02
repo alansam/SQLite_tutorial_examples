@@ -18,7 +18,7 @@ CREATE TABLE "invoices" (
   );
 CREATE INDEX [IFK_InvoiceCustomerId] ON "invoices" ([CustomerId]);
 
-.import tut_invoices.csv invoices
+.import --csv work/tut_invoices.csv invoices
 
 .schema invoices
 
